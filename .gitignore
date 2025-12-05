@@ -1,0 +1,92 @@
+# -----------------------------
+# Python & Virtual Environment
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual envs
+venv/
+env/
+.venv/
+ENV/
+
+# -----------------------------
+# Jupyter & Notebooks
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+.profile
+
+# -----------------------------
+# OS generated files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Build / Distribution
+# -----------------------------
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+*.spec
+
+# -----------------------------
+# PyTorch Model Files
+# -----------------------------
+*.pt
+*.pth
+*.ptl
+*.onnx
+
+# If you keep models in a folder:
+# models/
+# checkpoints/
+# runs/  # for TensorBoard
+
+# -----------------------------
+# Torch Lightning / Logging
+# -----------------------------
+lightning_logs/
+tensorboard_logs/
+tb_logs/
+events.out.tfevents.*
+
+# -----------------------------
+# Dataset / Large Files
+# -----------------------------
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# -----------------------------
+# Environment / Secrets
+# -----------------------------
+.env
+.env.*
+*.json
+*.yaml
+*config.json
+credentials/
+secret/
+keys/
+
+# -----------------------------
+# VSCode
+# -----------------------------
+.vscode/
+
+# -----------------------------
+# PyCharm / JetBrains
+# -----------------------------
+.idea/
+*.iml
